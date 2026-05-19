@@ -1,10 +1,16 @@
-# Multi-Agent AI Assistant Workflow
+# AgentFlow AI – Multi-Agent Workflow Automation Platform
 
-An AI-powered multi-agent workflow built using n8n to automate communication, content generation, and task handling through Telegram and AI agents.
+An AI-powered multi-agent workflow built using n8n, OpenAI, and Telegram to automate communication, content generation, and task handling through intelligent agents.
+
+## Workflow Preview
+
+![Workflow](workflow.png)
 
 ## Project Overview
 
-This workflow receives user requests through Telegram and intelligently processes both text and voice inputs. Voice messages are automatically transcribed and routed to an AI Agent that uses multiple specialized tools and agents to generate responses and perform actions.
+This workflow receives user requests through Telegram and intelligently processes both text and voice inputs. Voice messages are automatically transcribed and routed to an AI Agent that coordinates multiple specialized tools and agents to perform actions and generate responses.
+
+The goal of this workflow is to reduce manual effort and create scalable AI-driven automation.
 
 ## Features
 
@@ -37,7 +43,7 @@ Specialized Tools & Agents
 ↓  
 Response Generation  
 ↓  
-Telegram Response Delivery
+Telegram Response Delivery  
 
 ## Components Used
 
@@ -51,29 +57,56 @@ Telegram Response Delivery
 - AI Agent Controller
 
 ### Specialized Agents & Tools
-- Content Agent
-- Gmail Integration
-- Calendar Integration
-- Contact Agent
-- Calculator Tool
-- Thinking / Reasoning Module
+
+**Content Agent**
+- AI content generation
+
+**Gmail Integration**
+- Email automation and handling
+
+**Calendar Tool**
+- Schedule and task management
+
+**Contact Agent**
+- Contact-related actions
+
+**Calculator Tool**
+- Mathematical operations
+
+**Thinking Module**
+- Decision-making and reasoning support
 
 ## Tech Stack
 
 - n8n
 - OpenAI API
 - Telegram API
-- AI Agents
+- Python
 - REST APIs
 - Workflow Automation
 
+## Project Structure
+
+├── Multi_agent_workflow.json  
+├── multiagent_workflow.png  
+├── README.md  
+
+## Example Use Cases
+
+- Voice-to-text automation
+- AI content generation
+- Email automation
+- Contact management
+- Calendar scheduling
+- Intelligent assistant workflows
+
 ## Business Impact
 
-- Reduces repetitive manual tasks
-- Supports real-time interaction
+- Reduces repetitive manual work
 - Improves workflow efficiency
-- Automates communication processes
-- Enables scalable AI-driven operations
+- Enables real-time interaction
+- Supports scalable AI operations
+- Automates end-to-end processes
 
 ## Future Enhancements
 
